@@ -1,6 +1,6 @@
 Servo drive settings:
  * CN001 = 1
- * HN510 = 10A
+ * Hn510 = 10A
  * CN037 = 1
  * CN038 = 1
  * CN040 = 4
